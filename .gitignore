@@ -1,0 +1,22 @@
+# Virtual environment
+bin/
+lib/
+include/
+pyvenv.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Agent output
+notes.txt
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
